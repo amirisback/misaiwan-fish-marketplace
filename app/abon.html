@@ -1,175 +1,231 @@
 <!DOCTYPE html>
-<html>
-        <head>
-        <title>MISAIWAN - Sea Source</title>
-        <link rel="stylesheet" type="text/css" href="../css/template.css">
-        <link rel="stylesheet" type="text/css" href="../css/produks.css">
-        <link rel="icon" href="../img/Ikan.png">
-        </head>
-    <body>
-          <header>
-            <div class="nav-brand">
-                <img class="logo" src="../img/logo.png">
-            </div>
-            <div class="nav-menu">
-            <ul>           
-               <li><a href="../index.html">Produk &#9662</a>
-                 <ul>
-                     <li><a href="krupuk.html">Kerupuk</a></li>
-                     <li><a href="abon.html">Abon</a></li>
-                     <li><a href="bibit.html">Bibit</a></li>
-                 </ul>
-               </li> 
-               <li><a href="ikan.html">Jenis Ikan &#9662</a> 
-               <li><a href="pemesanan.html">Pemesanan &#9662</a></li>
-               <li><a href="">Customer Care &#9662</a>
-                <ul>
-                     <li><a href="bantuan.html">Pusat Bantuan</a></li>
-                     <li><a href="">Hubungi Kami Misaiwan.co.id</a></li>
-                     </li>
-               </ul>
-            </div>
-            <div class="form">
-                <form>
-                    <input id="search" name="search" type="text" placeholder="Temukan disini .." required minlength="6">
-                    <input type="submit" value="Cari">
-                </form>
-            </div>
-            <div class="login">
-                <ul>
-                    <li><a href="login.html">&#9636 Login</a></li>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MISAIWAN - Abon Ikan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="../img/Ikan.png">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#EF6C00',
+                        primaryHover: '#E91E63',
+                        tealBtn: '#006064',
+                        footerDark: '#3E2723',
+                        footerLight: '#EFEBE9',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800 m-0 p-0 overflow-x-hidden">
+    <!-- Header -->
+    <header class="border-b border-gray-300 bg-white sticky top-0 z-50 shadow-sm">
+        <div class="container mx-auto px-4 flex flex-wrap items-center justify-between py-4">
+            <!-- Logo -->
+            <a href="../index.html" class="flex-shrink-0">
+                <img class="w-16 h-auto" src="../img/logo.png" alt="Misaiwan Logo">
+            </a>
+
+            <!-- Navigation Menu -->
+            <nav class="hidden md:flex flex-1 justify-center relative">
+                <ul class="flex space-x-6 text-gray-600 font-medium font-sans">
+                    <li class="group relative">
+                        <a href="../index.html" class="hover:bg-gray-100 hover:text-gray-400 px-4 py-2 rounded transition block">Produk &#9662</a>
+                        <ul class="absolute hidden group-hover:block bg-gray-100 shadow-md min-w-[150px] mt-1 rounded z-50">
+                            <li><a href="krupuk.html" class="block px-4 py-3 hover:bg-gray-200 text-gray-600 hover:text-gray-800 transition">Kerupuk</a></li>
+                            <li><a href="abon.html" class="block px-4 py-3 hover:bg-gray-200 text-gray-600 hover:text-gray-800 transition">Abon</a></li>
+                            <li><a href="bibit.html" class="block px-4 py-3 hover:bg-gray-200 text-gray-600 hover:text-gray-800 transition">Bibit</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="ikan.html" class="hover:bg-gray-100 hover:text-gray-400 px-4 py-2 rounded transition block">Jenis Ikan</a></li>
+                    <li><a href="pemesanan.html" class="hover:bg-gray-100 hover:text-gray-400 px-4 py-2 rounded transition block">Pemesanan</a></li>
+                    <li class="group relative">
+                        <a href="#" class="hover:bg-gray-100 hover:text-gray-400 px-4 py-2 rounded transition block">Customer Care &#9662</a>
+                        <ul class="absolute hidden group-hover:block bg-gray-100 shadow-md min-w-[220px] mt-1 rounded z-50">
+                            <li><a href="bantuan.html" class="block px-4 py-3 hover:bg-gray-200 text-gray-600 hover:text-gray-800 transition">Pusat Bantuan</a></li>
+                            <li><a href="#" class="block px-4 py-3 hover:bg-gray-200 text-gray-600 hover:text-gray-800 transition">Hubungi Kami Misaiwan.co.id</a></li>
+                        </ul>
+                    </li>
                 </ul>
+            </nav>
+
+            <!-- Search and Login -->
+            <div class="flex items-center space-x-4">
+                <form class="hidden sm:flex items-center">
+                    <input id="search" name="search" type="text" placeholder="Temukan disini .." required minlength="6" class="border border-primary rounded-l-full py-1.5 px-4 outline-none focus:ring-1 focus:ring-primary text-sm w-48">
+                    <button type="submit" class="bg-primary hover:bg-primaryHover text-white py-1.5 px-4 rounded-r-full text-sm font-medium transition duration-300 border-t border-b border-r border-primary hover:border-primaryHover">Cari</button>
+                </form>
+                <a href="login.html" class="text-black hover:bg-yellow-800 hover:text-white px-4 py-2 rounded font-medium transition duration-300">
+                    &#9636 Login
+                </a>
             </div>
-            <div class="clearfloat"></div>
-        </header>
-            <article>
-                <div class="produk">
-                    <a href="pemesanan.html">
-                         <img class="pic" src="../img/abon/abon1.jpg">
-                         <div class="produk1">
-                            <p>Abon Ikan Nila</p>
-                            <p>Rp 25.000,00</p>
-                        </div>
-                      </a>
-                </div>
-                <div class="produk">
-                    <a href="pemesanan.html">
-                         <img class="pic" src="../img/abon/abon2.jpg">
-                         <div class="produk1">
-                            <p>Abon Ikan Bandeng</p>
-                            <p>Rp 45.000,00</p>
-                        </div>/
-                      </a>
-                </div>
-                <div class="produk">
-                    <a href="pemesanan.html">
-                         <img class="pic" src="../img/abon/abon3.jpg">
-                         <div class="produk1">
-                            <p>Abon Ikan Tenggiri</p>
-                            <p>Rp 30.000,00</p>
-                        </div>
-                      </a>
-                </div>
-                <div class="produk">
-                    <a href="pemesanan.html">
-                         <img class="pic" src="../img/abon/abon4.jpg">
-                         <div class="produk1">
-                            <p>Abon Ikan Kakap</p>
-                            <p>Rp 45.000,00</p>
-                        </div>
-                      </a>
-                </div>
-                <div class="produk">
-                    <a href="pemesanan.html">
-                         <img class="pic" src="../img/abon/abon5.jpg">
-                         <div class="produk1">
-                            <p>Abon Ikan Lele</p>
-                            <p>Rp 22.000,00</p>
-                        </div>
-                      </a>
-                </div>
-                 <div class="produk">
-                    <a href="pemesanan.html">
-                         <img class="pic" src="../img/abon/abon6.jpg">
-                         <div class="produk1">
-                            <p>Abon Ikan Tuna</p>
-                            <p>Rp 54.000,00</p>
-                        </div>
-                      </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="w-full">
+        <section class="container mx-auto px-4 py-12">
+            <h1 class="text-3xl font-bold text-center text-primary mb-10 border-b pb-4">Produk Abon Ikan</h1>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                <!-- Produk 1 -->
+                <a href="pemesanan.html" class="bg-white rounded-2xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300 overflow-hidden block">
+                    <div class="h-48 overflow-hidden aspect-video">
+                        <img src="../img/abon/abon1.jpg" alt="Abon Ikan Nila" class="w-full h-full object-cover">
                     </div>
-            </article>
-        <footer>
-        <div class="footerback">
-        <div class="footer1back">
-            <div class="footer1">
-                <div class="footer">
-                    <h2>Main Menu</h2>
-                    <p><a class="linkbutton" href="../index.html">- Produk</a></p>
-                    <p><a class="linkbutton" href="ikan.html">- Jenis Ikan</a></p>
-                    <p><a class="linkbutton" href="pemesanan.html">- Pemesanan</a></p>
-                    <p><a class="linkbutton" href="bantuan.html">- Customer Care<a></p>
-                </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-lg font-bold text-gray-800">Abon Ikan Nila</h3>
+                        <p class="text-primary font-bold text-xl mt-2">Rp 25.000,00</p>
+                    </div>
+                </a>
+                
+                <!-- Produk 2 -->
+                <a href="pemesanan.html" class="bg-white rounded-2xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300 overflow-hidden block">
+                    <div class="h-48 overflow-hidden aspect-video">
+                        <img src="../img/abon/abon2.jpg" alt="Abon Ikan Bandeng" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-lg font-bold text-gray-800">Abon Ikan Bandeng</h3>
+                        <p class="text-primary font-bold text-xl mt-2">Rp 45.000,00</p>
+                    </div>
+                </a>
+                
+                <!-- Produk 3 -->
+                <a href="pemesanan.html" class="bg-white rounded-2xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300 overflow-hidden block">
+                    <div class="h-48 overflow-hidden aspect-video">
+                        <img src="../img/abon/abon3.jpg" alt="Abon Ikan Tenggiri" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-lg font-bold text-gray-800">Abon Ikan Tenggiri</h3>
+                        <p class="text-primary font-bold text-xl mt-2">Rp 30.000,00</p>
+                    </div>
+                </a>
+                
+                <!-- Produk 4 -->
+                <a href="pemesanan.html" class="bg-white rounded-2xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300 overflow-hidden block">
+                    <div class="h-48 overflow-hidden aspect-video">
+                        <img src="../img/abon/abon4.jpg" alt="Abon Ikan Kakap" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-lg font-bold text-gray-800">Abon Ikan Kakap</h3>
+                        <p class="text-primary font-bold text-xl mt-2">Rp 45.000,00</p>
+                    </div>
+                </a>
+                
+                <!-- Produk 5 -->
+                <a href="pemesanan.html" class="bg-white rounded-2xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300 overflow-hidden block">
+                    <div class="h-48 overflow-hidden aspect-video">
+                        <img src="../img/abon/abon5.jpg" alt="Abon Ikan Lele" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-lg font-bold text-gray-800">Abon Ikan Lele</h3>
+                        <p class="text-primary font-bold text-xl mt-2">Rp 22.000,00</p>
+                    </div>
+                </a>
+                
+                <!-- Produk 6 -->
+                <a href="pemesanan.html" class="bg-white rounded-2xl shadow-md hover:shadow-xl transform hover:-translate-y-2 transition duration-300 overflow-hidden block">
+                    <div class="h-48 overflow-hidden aspect-video">
+                        <img src="../img/abon/abon6.jpg" alt="Abon Ikan Tuna" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-lg font-bold text-gray-800">Abon Ikan Tuna</h3>
+                        <p class="text-primary font-bold text-xl mt-2">Rp 54.000,00</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
 
-                <div class="footer">
-                    <h2>Layanan Pelanggan</h2>
-                    <p><a class="linkbutton" href="">- Pusat Bantuan</a></p>
-                    <p><a class="linkbutton" href="">- Pembayaran</a></p>
-                    <p><a class="linkbutton" href="">- Pengiriman</a></li>
-                    <p><a class="linkbutton" href="">- Cara Pengembalian<a></p> 
+    <!-- Footer -->
+    <footer>
+        <div class="bg-footerDark text-white pt-12 pb-8">
+            <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Main Menu -->
+                <div>
+                    <h2 class="text-xl font-bold mb-4 border-b border-gray-600 pb-2">Main Menu</h2>
+                    <ul class="space-y-2">
+                        <li><a href="../index.html" class="hover:text-gray-300 transition">- Produk</a></li>
+                        <li><a href="ikan.html" class="hover:text-gray-300 transition">- Jenis Ikan</a></li>
+                        <li><a href="pemesanan.html" class="hover:text-gray-300 transition">- Pemesanan</a></li>
+                        <li><a href="bantuan.html" class="hover:text-gray-300 transition">- Customer Care</a></li>
+                    </ul>
                 </div>
-
-                <div class="footer">
-                    <h2>Contact us</h2>
-                        <p>Dayeuhkolot, Bandung, Indonesia</p>
-                        <p>087734606252</p>
-                        <p>@faisalamir</p>  
-                        <p>@saifulapriyanto</p>
+                <!-- Layanan Pelanggan -->
+                <div>
+                    <h2 class="text-xl font-bold mb-4 border-b border-gray-600 pb-2">Layanan Pelanggan</h2>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-gray-300 transition">- Pusat Bantuan</a></li>
+                        <li><a href="#" class="hover:text-gray-300 transition">- Pembayaran</a></li>
+                        <li><a href="#" class="hover:text-gray-300 transition">- Pengiriman</a></li>
+                        <li><a href="#" class="hover:text-gray-300 transition">- Cara Pengembalian</a></li>
+                    </ul>
                 </div>
-
-                <div class="footer">
-                    <h2 class="lapor">Laporkan Masalah</h2>
-                    <ul>
+                <!-- Contact Us -->
+                <div>
+                    <h2 class="text-xl font-bold mb-4 border-b border-gray-600 pb-2">Contact us</h2>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>Dayeuhkolot, Bandung, Indonesia</li>
+                        <li>087734606252</li>
+                        <li>@faisalamir</li>
+                        <li>@saifulapriyanto</li>
+                    </ul>
+                </div>
+                <!-- Laporkan Masalah -->
+                <div>
+                    <h2 class="text-xl font-bold mb-4 border-b border-gray-600 pb-2">Laporkan Masalah</h2>
+                    <div class="text-gray-300 space-y-2">
                         <p>Ada Pertanyaan? Hubungi Kami di Live Chats</p>
                         <p>Senin - Jum'at : 08.00 - 20.00</p>
                         <p>Sabtu - Minggu & Hari Libur : 09.00 - 16.00</p>
-                    </ul> 
+                    </div>
                 </div>
-</div>
-            </div>
-
-            <div class="footer3back">
-             <div class="footer2">
-                <div class="footer">
-                    <h2>Follow us</h2>
-                    <img class="imag" href=""src="../img/instagram.png">
-                    <img class="imag" href=""src="../img/twitter.png">
-                    <img class="imag" href=""src="../img/line.png">
-                    <img class="imag" href=""src="../img/facebook.png">
-                </div>
-                <div class="footer">
-                    <h2>Metode Pembayaran</h2>
-                    <img class="bayar" src="../img/bni.png">
-                    <img class="bayar" src="../img/bca.png">
-                </div>
-            </div>
-
-             <div class="footer3">
-                <div class="footer" class="fontfooter">
-                    <h2>Joins Us - Misaiwan - Sea Source Terkemuka di Indonesia</h2>
-                        <p>MISAIWAN adalah perintis web ikan di beberapa Pulau dengan pertumbuhan tercepat di Indonesia yang menawarkan pengalaman belanja  cepat, aman dan nyaman dengan produk-produk dalam kategori mulai dari Kerupuk, Abon ,dan Bibit Ikan. MISAIWAN selalu berjuang untuk memberikan pelanggan yang terbaik termasuk dengan menawarkan beberapa metode pembayaran, pengembalian gratis, layanan konsumen yang baik dan garansi komitmen. Sebagai situs belanja mudah terbaik di Indonesia, MISAIWAN.co.id selalu menyediakan deretan produk tak terhitung jumlahnya yang selalu di update tiap hari. Kami selalu memastikan bahwa anda mendapatkan penawaran terbaru dan terbaik lewat promo-promo kami.</p>
-                        <h2>Situs Jual Beli Mudah Terbaik dan Terpercaya</h2>
-
-                        <p>Kami terus memperluas jangkauan produk kami seperti kategori Ikan dan Makanan yang terbuat dari ikan menawarkan pilihan kualitas ikan terbaik yang akan Anda temukan semua pada ujung jari Anda. Belanja Mudah di Indonesia tidak pernah semudah ini! Tetap terhubung dan dapatkan transaksi setiap harinya. Ingat, setiap hari adalah hari belanja di MISAIWAN. Lebih dari sekedar salah satu toko ikan di Indonesia, MISAIWAN.co.id adalah prioritas tertinggi kami untuk menciptakan pengalaman belanja mudah terbaik untuk setiap pelanggan di Indonesia. Jadi mulai belanja mudah dan jika Anda punya pertanyaan silakan telepon atau email kami. Selain menyediakan pengalaman beli yang lengkap dan mudah bagi konsumen, MISAIWAN.co.id juga memastikan kepuasan seller untuk jual online produk mereka dengan berbagai dukungan yang maksimal. Sehingga sinergi antara pelanggan dan seller menciptakan budaya jual beli mudah terbaik di Indonesia!</p>
-
-
-                         <p class="copyright">Copyright &copy MISAIWAN 2016 All rights reserved</p> 
-
-                </div>
-
-                </div>
-            </div>
             </div>
         </div>
-        </footer>
-    </body>
+
+        <div class="bg-gray-50 text-gray-800 py-8">
+            <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8 items-center border-b border-gray-200 pb-8 mb-8">
+                <!-- Follow Us -->
+                <div>
+                    <h2 class="text-lg font-bold mb-4 text-center md:text-left">Follow us</h2>
+                    <div class="flex justify-center md:justify-start space-x-4">
+                        <a href="#"><img class="w-8 h-8 opacity-80 hover:opacity-100 transition" src="../img/instagram.png" alt="Instagram"></a>
+                        <a href="#"><img class="w-8 h-8 opacity-80 hover:opacity-100 transition" src="../img/twitter.png" alt="Twitter"></a>
+                        <a href="#"><img class="w-8 h-8 opacity-80 hover:opacity-100 transition" src="../img/line.png" alt="Line"></a>
+                        <a href="#"><img class="w-8 h-8 opacity-80 hover:opacity-100 transition" src="../img/facebook.png" alt="Facebook"></a>
+                    </div>
+                </div>
+                <!-- Payment -->
+                <div>
+                    <h2 class="text-lg font-bold mb-4 text-center md:text-left">Metode Pembayaran</h2>
+                    <div class="flex justify-center md:justify-start space-x-4 items-center">
+                        <img class="h-10 object-contain" src="../img/bni.png" alt="BNI">
+                        <img class="h-10 object-contain" src="../img/bca.png" alt="BCA">
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Section -->
+            <div class="bg-footerLight py-8">
+                <div class="container mx-auto px-4 text-sm text-gray-600 text-justify space-y-4">
+                    <h2 class="text-base font-bold text-gray-800 text-left">Joins Us - Misaiwan - Sea Source Terkemuka di Indonesia</h2>
+                    <p>MISAIWAN adalah perintis web ikan di beberapa Pulau dengan pertumbuhan tercepat di Indonesia yang menawarkan pengalaman belanja cepat, aman dan nyaman dengan produk-produk dalam kategori mulai dari Kerupuk, Abon, dan Bibit Ikan. MISAIWAN selalu berjuang untuk memberikan pelanggan yang terbaik termasuk dengan menawarkan beberapa metode pembayaran, pengembalian gratis, layanan konsumen yang baik dan garansi komitmen. Sebagai situs belanja mudah terbaik di Indonesia, MISAIWAN.co.id selalu menyediakan deretan produk tak terhitung jumlahnya yang selalu di update tiap hari. Kami selalu memastikan bahwa anda mendapatkan penawaran terbaru dan terbaik lewat promo-promo kami.</p>
+                    
+                    <h2 class="text-base font-bold text-gray-800 text-left mt-6">Situs Jual Beli Mudah Terbaik dan Terpercaya</h2>
+                    <p>Kami terus memperluas jangkauan produk kami seperti kategori Ikan dan Makanan yang terbuat dari ikan menawarkan pilihan kualitas ikan terbaik yang akan Anda temukan semua pada ujung jari Anda. Belanja Mudah di Indonesia tidak pernah semudah ini! Tetap terhubung dan dapatkan transaksi setiap harinya. Ingat, setiap hari adalah hari belanja di MISAIWAN. Lebih dari sekedar salah satu toko ikan di Indonesia, MISAIWAN.co.id adalah prioritas tertinggi kami untuk menciptakan pengalaman belanja mudah terbaik untuk setiap pelanggan di Indonesia. Jadi mulai belanja mudah dan jika Anda punya pertanyaan silakan telepon atau email kami. Selain menyediakan pengalaman beli yang lengkap dan mudah bagi konsumen, MISAIWAN.co.id juga memastikan kepuasan seller untuk jual online produk mereka dengan berbagai dukungan yang maksimal. Sehingga sinergi antara pelanggan dan seller menciptakan budaya jual beli mudah terbaik di Indonesia!</p>
+                </div>
+                
+                <!-- Copyright -->
+                <div class="container mx-auto px-4 mt-8 pt-4 border-t border-gray-300">
+                    <p class="text-center text-gray-500 font-medium">Copyright &copy; MISAIWAN 2016 All rights reserved</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>
